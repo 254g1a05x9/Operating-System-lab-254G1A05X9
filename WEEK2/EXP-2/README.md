@@ -22,3 +22,4 @@ Files in ..:
   ..
 testfile.txt written and closed
 ```
+![output](exp2.png)
