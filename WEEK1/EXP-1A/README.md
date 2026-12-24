@@ -146,3 +146,6 @@ a.txt
 dir1
 dir3
 ```
+![1](exp1a-1.png)
+![2](exp1a-2.png)
+![3](exp1a-3.png)
