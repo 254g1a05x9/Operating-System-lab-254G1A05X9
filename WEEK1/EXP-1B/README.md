@@ -27,3 +27,4 @@ hello os lab
 $ ./touch newfile.txt
 File created: newfile.txt
 ```
+![output](exp1b.png)
