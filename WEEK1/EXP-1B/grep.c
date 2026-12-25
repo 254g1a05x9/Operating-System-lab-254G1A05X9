@@ -1,12 +1,32 @@
 #include <stdio.h>
 #include <string.h>
-int main(int c, char *v[]) {
-    if (c != 3) return 1;
-    FILE *f = fopen(v[2], "r");
-    if (!f) { perror(v[2]); return 1; }
-    char line[1024];
-    while (fgets(line, sizeof line, f))
-        if (strstr(line, v[1])) printf("%s", line);
-    fclose(f);
+
+int main() {
+    char filename[100], word[100], line[500];
+    FILE *fp;
+
+    printf("Enter file name: ");
+    scanf("%99s", filename);
+
+    printf("Enter word to search: ");
+    scanf("%99s", word);
+
+    fp = fopen(filename, "r");
+
+    if (fp == NULL) {
+        printf("File not found\n");
+        return 1;
+    }
+
+    printf("Matching lines:\n");
+
+    while (fgets(line, sizeof(line), fp)) {
+        if (strstr(line, word) != NULL) {
+            printf("%s", line);
+        }
+    }
+
+    fclose(fp);
+
     return 0;
 }
