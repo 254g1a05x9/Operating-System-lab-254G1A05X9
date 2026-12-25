@@ -1,13 +1,39 @@
-#include <stdio.h>
-int main(int c, char *v[]) {
-    if (c != 3) return 1;
-    FILE *in = fopen(v[1], "r");
-    if (!in) { perror(v[1]); return 1; }
-    FILE *out = fopen(v[2], "w");
-    if (!out) { perror(v[2]); return 1; }
+ #include <stdio.h>
+
+int main() {
+    char source[100], destination[100];
+    FILE *src, *dest;
     int ch;
-    while ((ch = fgetc(in)) != EOF) fputc(ch, out);
-    fclose(in); fclose(out);
+
+    printf("Enter source file name: ");
+    scanf("%99s", source);
+
+    printf("Enter destination file name: ");
+    scanf("%99s", destination);
+
+    src = fopen(source, "r");
+
+    if (src == NULL) {
+        printf("Source file not found\n");
+        return 1;
+    }
+
+    dest = fopen(destination, "w");
+
+    if (dest == NULL) {
+        printf("Cannot create destination file\n");
+        fclose(src);
+        return 1;
+    }
+
+    while ((ch = fgetc(src)) != EOF) {
+        fputc(ch, dest);
+    }
+
     printf("File copied successfully\n");
+
+    fclose(src);
+    fclose(dest);
+
     return 0;
 }
