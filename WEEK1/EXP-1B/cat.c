@@ -1,10 +1,27 @@
-#include <stdio.h>
-int main(int c, char *v[]) {
-    if (c != 2) return 1;
-    FILE *f = fopen(v[1], "r");
-    if (!f) { perror(v[1]); return 1; }
+  #include <stdio.h>
+
+int main() {
+    char filename[100];
+    FILE *fp;
     int ch;
-    while ((ch = fgetc(f)) != EOF) putchar(ch);
-    fclose(f);
+
+    printf("Enter file name: ");
+    scanf("%99s", filename);
+
+    fp = fopen(filename, "r");
+
+    if (fp == NULL) {
+        printf("File not found\n");
+        return 1;
+    }
+
+    printf("File contents:\n");
+
+    while ((ch = fgetc(fp)) != EOF) {
+        putchar(ch);
+    }
+
+    fclose(fp);
+
     return 0;
 }
