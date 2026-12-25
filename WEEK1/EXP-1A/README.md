@@ -1,115 +1,346 @@
-# Experiment 1A: Basic UNIX Commands
+ It is an operating system lab
+# Experiment 1(a): Practicing Basic UNIX Commands
 
-## General Commands
+## Aim
+To practice basic UNIX commands.
+
+## 1. GENERAL COMMANDS
+
 ```bash
-# 1. Date and time
+# 1. Display current date and time
 date
-# 2. Date only
+```
+
+# Output:
+![Date](images/date.png)
+
+```bash
+# 2. Display date only
 date +%D
-# 3. Time only
+```
+# Output:
+![Date](images/dateD.png)
+
+```bash
+# 3. Display time only
 date +%T
-# 4. Year
+```
+
+# Output:
+![Time](images/dateT.png)
+
+```bash
+# 4. Display year
 date +%Y
-# 5. Hour
+```
+
+# Output:
+![Year](images/dateY.png)
+
+```bash
+# 5. Display hour
 date +%H
-# 6. Current month calendar
+```
+
+# Output:
+![Hour](images/dateH.png)
+
+```bash
+# 6. Display current month calendar
 cal
-# 7. Year calendar
+```
+
+# Output:
+![Calendar](images/calculator.png)
+
+```bash
+# 7. Display calendar of a year
 cal 2026
-# 8. Month calendar
+```
+
+# Output:
+![Year Calendar](images/calyear.png)
+
+```bash
+# 8. Display calendar of a specific month and year
 cal 12 2026
-# 9. Logged in users
+```
+
+# Output:
+![Month Calendar](images/calmonyear.png)
+
+```bash
+# 9. Display all logged-in users
 who
-# 10. Current login details
+```
+
+# Output:
+![Who](images/who.png)
+
+```bash
+# 10. Display current user details
 who am i
-# 11. Terminal name
+```
+
+# Output:
+![Who Am I](images/whoami.png)
+
+```bash
+# 11. Display terminal name
 tty
-# 12. Operating system
+```
+# Output:
+![TTY](images/tty.png)
+
+```bash
+# 12. Display operating system
 uname
-# 13. Kernel version
+```
+
+# Output:
+![Uname](images/uname.png)
+
+```bash
+# 13. Display kernel version
 uname -r
-# 14. Host name
+```
+
+# Output:
+![Kernel Version](images/uname%20-r.png)
+
+```bash
+# 14. Display node name
 uname -n
-# 15. Print text
-echo "hello"
-# 16. Home directory
+```
+
+# Output:
+![Node Name](images/uname%20-n.png)
+
+```bash
+# 15. Display given text
+echo "Hello World"
+```
+
+# Output:
+![Echo](images/echotxt.png)
+
+```bash
+# 16. Display home directory
 echo $HOME
-# 17. Calculator
+```
+
+# Output:
+![Home](images/echohome.png)
+
+```bash
+# 17. Basic calculator
 bc
+```
+
+# Output:
+![Calculator](images/bc.png)
+
+```bash
 # 18. Print a file
-lp a.txt
-# 19. Manual of a command
+lp file1
+```
+
+# Output:
+![LP](images/lpfile.png)
+
+```bash
+# 19. Display manual of a command
 man ls
-# 20. Command history
+```
+
+# Output:
+![Manual](images/man%20ls.png)
+
+```bash
+# 20. Display command history
 history
 ```
 
-## Directory Commands
-```bash
-# 21. Present directory
-pwd
-# 22. Make a directory
-mkdir dir1
-# 23. Make two directories
-mkdir dir2 dir3
-# 24. Enter a directory
-cd dir1
-# 25. Go to home
-cd
-# 26. Go to root
-cd /
-# 27. Go to parent directory
-cd ..
-# 28. Remove empty directory
-rmdir ~/practice/dir2
-```
+# Output:
+![History](images/history.png)
 
-## File Commands
 ```bash
-# 29. Create a file
-cat > a.txt
-# 30. Display a file
-cat a.txt
-# 31. Append to a file
-cat >> a.txt
-# 32. Copy a file
-cp a.txt b.txt
-# 33. Copy with warning
-cp -i a.txt b.txt
-# 34. Copy a directory
-cp -r dir1 dir4
-# 35. Rename a file
-mv b.txt c.txt
-# 36. Move files
-mv a.txt c.txt dir3
-# 37. List files
-ls
-# 38. List a directory
-ls dir3
-# 39. List by pattern
-ls d*
-# 40. List hidden files
-ls -a
-# 41. List across columns
-ls -x dir3
-# 42. List subdirectories
-ls -R
-# 43. Long listing
-ls -l
-# 44. Compare files
-cmp dir3/a.txt dir3/c.txt
-# 45. Word count
-wc dir3/a.txt
-# 46. Change permissions
-chmod 740 dir3/a.txt
-# 47. Delete a file
-rm dir3/c.txt
-# 48. Delete all files
-rm ~/practice/*
-# 49. Delete files and directories
-rm -r ~/practice/*
-# 50. Exit
+# 21. Exit
 exit
 ```
 
-## Output
+# Output:
+![Exit](images/exit.png)
+```
+
+## 2. DIRECTORY COMMANDS
+
+```bash
+# 22. Display present working directory
+pwd
+```
+
+# Output:
+![PWD](images/pwd,mkdir.png)
+
+```bash
+# 23. Create a directory
+mkdir dir
+```
+
+# Output:
+![Mkdir](images/pwd,mkdir.png)
+
+```bash
+# 24. Create multiple directories
+mkdir dir1 dir2
+```
+
+# Output:
+![Multiple Directories](images/mkdirdir1.png)
+
+```bash
+# 25. Change directory
+cd subdir
+```
+
+# Output:
+![CD](images/cd%20dir1.png)
+
+```bash
+# 26. Switch to home directory
+cd
+```
+
+# Output:
+![Home Directory](images/cd.png)
+
+```bash
+# 27. Switch to root directory
+cd /
+```
+
+# Output:
+![Root Directory](images/cdslash.png)
+
+```bash
+# 28. Move to parent directory
+cd ..
+```
+
+# Output:
+![Parent Directory](images/cd...png)
+
+```bash
+# 29. Remove empty directory
+rmdir subdir
+```
+
+# Output:
+![Rmdir](images/rmdir.png)
+```
+## 3. FILE COMMANDS
+
+```bash
+# 30. Create a file with contents
+cat > file1
+```
+
+# Output:
+![Create File](images/cat%20filename.png)
+
+```bash
+# 31. Display file contents
+cat file1
+```
+
+# Output:
+![Display File](images/cat%20display.png)
+
+```bash
+# 32. Append contents to a file
+cat >> file1
+```
+
+# Output:
+![Append File](images/cat%20append.png)
+
+```bash
+# 33. Copy a file
+cp file1 file2
+```
+```bash
+# 34. Copy with confirmation
+cp -i file1 file2
+```
+```bash
+# 35. Copy directory recursively
+cp -r dir1 dir2
+```
+```bash
+# 36. Rename a file
+mv file1 file2
+```
+```bash
+# 37. Move multiple files to a directory
+mv f1 f2 f3 dir
+```
+
+```bash
+# 38. Remove a file
+rm file1
+```
+```bash
+# 39. Remove all non-hidden files
+rm *
+```
+```bash
+# 40. Remove files and directories recursively
+rm -r *
+```
+```bash
+# 41. List files and directories
+ls
+```
+```bash
+# 42. Check a file or directory
+ls file1
+```
+```bash
+# 43. List files matching a pattern
+ls name*
+```
+```bash
+# 44. List hidden files
+ls -a
+```
+```bash
+# 45. List directory contents in columns
+ls -x dir
+```
+
+```bash
+# 46. Recursive listing
+ls -R
+```
+```bash
+# 47. Long listing
+ls -l
+```
+```bash
+# 48. Compare two files
+cmp file1 file2
+```
+```bash
+# 49. Count lines, words and bytes
+wc file1
+```
+```bash
+# 50. Change file permissions
+chmod 740 file1
+```
+# Output:
+![All File](images/filecommands.png)
+
+## Result
+Thus, the basic UNIX commands were practiced and their outputs were verified successfully.
