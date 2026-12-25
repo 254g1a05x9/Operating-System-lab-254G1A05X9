@@ -12,14 +12,14 @@ date
 ```
 
 # Output:
-![Date](images/date.png)
+![Date](date.png)
 
 ```bash
 # 2. Display date only
 date +%D
 ```
 # Output:
-![Date](images/dateD.png)
+![Date](dateD.png)
 
 ```bash
 # 3. Display time only
@@ -27,7 +27,7 @@ date +%T
 ```
 
 # Output:
-![Time](images/dateT.png)
+![Time](dateT.png)
 
 ```bash
 # 4. Display year
@@ -35,7 +35,7 @@ date +%Y
 ```
 
 # Output:
-![Year](images/dateY.png)
+![Year](dateY.png)
 
 ```bash
 # 5. Display hour
@@ -43,7 +43,7 @@ date +%H
 ```
 
 # Output:
-![Hour](images/dateH.png)
+![Hour](dateH.png)
 
 ```bash
 # 6. Display current month calendar
@@ -51,7 +51,7 @@ cal
 ```
 
 # Output:
-![Calendar](images/calculator.png)
+![Calendar](calculator.png)
 
 ```bash
 # 7. Display calendar of a year
@@ -59,7 +59,7 @@ cal 2026
 ```
 
 # Output:
-![Year Calendar](images/calyear.png)
+![Year Calendar](calyear.png)
 
 ```bash
 # 8. Display calendar of a specific month and year
@@ -67,7 +67,7 @@ cal 12 2026
 ```
 
 # Output:
-![Month Calendar](images/calmonyear.png)
+![Month Calendar](calmonyear.png)
 
 ```bash
 # 9. Display all logged-in users
@@ -75,7 +75,7 @@ who
 ```
 
 # Output:
-![Who](images/who.png)
+![Who](who.png)
 
 ```bash
 # 10. Display current user details
@@ -83,14 +83,14 @@ who am i
 ```
 
 # Output:
-![Who Am I](images/whoami.png)
+![Who Am I](whoami.png)
 
 ```bash
 # 11. Display terminal name
 tty
 ```
 # Output:
-![TTY](images/tty.png)
+![TTY](tty.png)
 
 ```bash
 # 12. Display operating system
@@ -98,7 +98,7 @@ uname
 ```
 
 # Output:
-![Uname](images/uname.png)
+![Uname](uname.png)
 
 ```bash
 # 13. Display kernel version
@@ -106,7 +106,7 @@ uname -r
 ```
 
 # Output:
-![Kernel Version](images/uname%20-r.png)
+![Kernel Version](uname-r.png)
 
 ```bash
 # 14. Display node name
@@ -114,7 +114,7 @@ uname -n
 ```
 
 # Output:
-![Node Name](images/uname%20-n.png)
+![Node Name](uname%20-n.png)
 
 ```bash
 # 15. Display given text
@@ -122,7 +122,7 @@ echo "Hello World"
 ```
 
 # Output:
-![Echo](images/echotxt.png)
+![Echo](echotxt.png)
 
 ```bash
 # 16. Display home directory
@@ -130,7 +130,7 @@ echo $HOME
 ```
 
 # Output:
-![Home](images/echohome.png)
+![Home](echohome.png)
 
 ```bash
 # 17. Basic calculator
@@ -138,7 +138,7 @@ bc
 ```
 
 # Output:
-![Calculator](images/bc.png)
+![Calculator](bc.png)
 
 ```bash
 # 18. Print a file
@@ -146,7 +146,7 @@ lp file1
 ```
 
 # Output:
-![LP](images/lpfile.png)
+![LP](lpfile.png)
 
 ```bash
 # 19. Display manual of a command
@@ -154,7 +154,7 @@ man ls
 ```
 
 # Output:
-![Manual](images/man%20ls.png)
+![Manual](man%20ls.png)
 
 ```bash
 # 20. Display command history
@@ -162,7 +162,7 @@ history
 ```
 
 # Output:
-![History](images/history.png)
+![History](history.png)
 
 ```bash
 # 21. Exit
@@ -170,7 +170,7 @@ exit
 ```
 
 # Output:
-![Exit](images/exit.png)
+![Exit](exit.png)
 ```
 
 ## 2. DIRECTORY COMMANDS
@@ -181,7 +181,7 @@ pwd
 ```
 
 # Output:
-![PWD](images/pwd,mkdir.png)
+![PWD](pwd,mkdir.png)
 
 ```bash
 # 23. Create a directory
@@ -189,7 +189,7 @@ mkdir dir
 ```
 
 # Output:
-![Mkdir](images/pwd,mkdir.png)
+![Mkdir](pwd,mkdir.png)
 
 ```bash
 # 24. Create multiple directories
@@ -197,7 +197,7 @@ mkdir dir1 dir2
 ```
 
 # Output:
-![Multiple Directories](images/mkdirdir1.png)
+![Multiple Directories](mkdirdir1.png)
 
 ```bash
 # 25. Change directory
@@ -205,7 +205,7 @@ cd subdir
 ```
 
 # Output:
-![CD](images/cd%20dir1.png)
+![CD](cd%20dir1.png)
 
 ```bash
 # 26. Switch to home directory
@@ -213,7 +213,7 @@ cd
 ```
 
 # Output:
-![Home Directory](images/cd.png)
+![Home Directory](cd.png)
 
 ```bash
 # 27. Switch to root directory
@@ -221,7 +221,7 @@ cd /
 ```
 
 # Output:
-![Root Directory](images/cdslash.png)
+![Root Directory](cdslash.png)
 
 ```bash
 # 28. Move to parent directory
@@ -229,7 +229,7 @@ cd ..
 ```
 
 # Output:
-![Parent Directory](images/cd...png)
+![Parent Directory](cd...png)
 
 ```bash
 # 29. Remove empty directory
@@ -237,7 +237,7 @@ rmdir subdir
 ```
 
 # Output:
-![Rmdir](images/rmdir.png)
+![Rmdir](rmdir.png)
 ```
 ## 3. FILE COMMANDS
 
@@ -247,7 +247,7 @@ cat > file1
 ```
 
 # Output:
-![Create File](images/cat%20filename.png)
+![Create File](cat%20filename.png)
 
 ```bash
 # 31. Display file contents
@@ -255,7 +255,7 @@ cat file1
 ```
 
 # Output:
-![Display File](images/cat%20display.png)
+![Display File](cat%20display.png)
 
 ```bash
 # 32. Append contents to a file
@@ -263,7 +263,7 @@ cat >> file1
 ```
 
 # Output:
-![Append File](images/cat%20append.png)
+![Append File](cat%20append.png)
 
 ```bash
 # 33. Copy a file
@@ -340,7 +340,8 @@ wc file1
 chmod 740 file1
 ```
 # Output:
-![All File](images/filecommands.png)
+![All File](filecommands.png)
+![All File](filecommands1.png)
 
 ## Result
 Thus, the basic UNIX commands were practiced and their outputs were verified successfully.
