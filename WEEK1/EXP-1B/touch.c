@@ -1,24 +1,15 @@
-#include <stdio.h>
+ #include <stdio.h>
 
-int main()
-{
-    FILE *fp;
+int main() {
     char filename[100];
+    FILE *fp;
 
     printf("Enter file name: ");
     scanf("%99s", filename);
 
     fp = fopen(filename, "w");
 
-    if (fp == NULL)
-    {
-        printf("File creation failed");
+    if (fp == NULL) {
+        printf("File creation failed\n");
         return 1;
     }
-
-    printf("File created successfully");
-
-    fclose(fp);
-
-    return 0;
-}
