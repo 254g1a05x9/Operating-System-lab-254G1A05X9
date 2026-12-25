@@ -1,11 +1,24 @@
-#include <stdio.h>
+ #include <stdio.h>
 #include <dirent.h>
-int main(void) {
-    DIR *d = opendir(".");
-    if (!d) return 1;
-    struct dirent *e;
-    while ((e = readdir(d)) != NULL)
-        if (e->d_name[0] != '.') printf("%s\n", e->d_name);
-    closedir(d);
+
+int main() {
+    DIR *dir;
+    struct dirent *entry;
+
+    dir = opendir(".");
+
+    if (dir == NULL) {
+        printf("Cannot open directory\n");
+        return 1;
+    }
+
+    printf("Files in current directory:\n");
+
+    while ((entry = readdir(dir)) != NULL) {
+        printf("%s\n", entry->d_name);
+    }
+
+    closedir(dir);
+
     return 0;
 }
